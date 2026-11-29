@@ -51,7 +51,7 @@ I enjoy exploring emerging technologies, solving cybersecurity problems, and tur
 
 ---
 
-## `$ mission.exe` | Areas of Interest
+ | Areas of Interest
 
 <table>
 <tr>
@@ -84,7 +84,7 @@ I enjoy exploring emerging technologies, solving cybersecurity problems, and tur
 
 ---
 
-## `$ tech_stack` | Technologies & Tools
+ | Technologies & Tools
 
 ### Programming & Development
 
@@ -113,7 +113,7 @@ I enjoy exploring emerging technologies, solving cybersecurity problems, and tur
 
 ---
 
-## `$ ls ./featured-projects`
+./featured-projects`
 
 ### 01. Intrusion Detection System
 
@@ -155,7 +155,7 @@ An integrated platform designed to simplify organizational information security 
 
 ---
 
-## `$ achievements.log`
+
 
 🏆 **Smart India Hackathon (SIH)**
 
@@ -167,7 +167,7 @@ Worked on *Conversational SIEM Assistant for Investigation and Automated Threat 
 
 ---
 
-## `$ connect --with-me`
+ connect --with-me`
 
 I'm always interested in connecting with people working in cybersecurity, GRC, information security, and technology.
 
