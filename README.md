@@ -18,34 +18,30 @@
 
 ## `$ whoami`
 
-```python
-class ShwetaGupta:
-    def __init__(self):
-        self.name = "Shweta Gupta"
-        self.education = "B.Tech CSE - Cyber Security"
-        self.university = "Rashtriya Raksha University"
-        self.location = "India"
+<div align="center">
 
-        self.interests = [
-            "Cybersecurity",
-            "Governance, Risk & Compliance",
-            "Information Security",
-            "Security Automation",
-            "Digital Forensics"
-        ]
+### Hi, I'm Shweta Gupta! 👋
 
-        self.specialization = [
-            "GRC & ISMS",
-            "ISO 27001",
-            "Risk Assessment",
-            "Security Monitoring"
-        ]
+**Cybersecurity Student | GRC Enthusiast | Security Researcher**
 
-    def motto(self):
-        return "Build. Secure. Innovate."
+</div>
 
-me = ShwetaGupta()
-```
+I'm pursuing **B.Tech in Computer Science & Engineering (Cyber Security)** at **Rashtriya Raksha University, Gandhinagar**.
+
+I'm passionate about cybersecurity, information security, and building practical technology-driven solutions.
+
+My primary interests include:
+
+- 🛡️ Cybersecurity & Threat Detection
+- 📋 Governance, Risk & Compliance (GRC)
+- 🔐 Information Security Management Systems (ISMS)
+- 📊 Risk Assessment & ISO 27001
+- ⚙️ Security Automation
+- 🔎 Digital Forensics
+
+I enjoy combining technical problem-solving with security governance to create solutions that help make digital environments safer.
+
+**My Motto:** Build. Secure. Innovate.
 
 I'm a Computer Science and Cybersecurity student passionate about building practical security solutions and understanding how organizations protect their digital assets.
 
