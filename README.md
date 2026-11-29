@@ -16,7 +16,7 @@
 
 ---
 
-## `$ whoami`
+
 
 <div align="center">
 
