@@ -1,25 +1,23 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0B0618,25:4C1D95,55:A855F7,80:FF2E93,100:00F5D4&text=SHWETA%20GUPTA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CYBERSECURITY%20%E2%9A%A1%20GRC%20%E2%9A%A1%20INFORMATION%20SECURITY&descSize=16&descAlignY=60" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=00F5D4&center=true&vCenter=true&width=850&height=60&lines=%E2%9A%A1+THINK+SECURE.+BUILD+SMART.;%F0%9F%9B%A1%EF%B8%8F+CYBERSECURITY+%7C+GRC+%7C+SECURITY+INNOVATION;%F0%9F%92%9C+TURNING+IDEAS+INTO+IMPACT;%F0%9F%94%AE+SECURITY+IS+NOT+JUST+A+FEATURE." alt="Neon animated introduction"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0618,50:7C3AED,100:FF2E93&height=200&section=header&text=SHWETA%20GUPTA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20GRC%20%7C%20INFORMATION%20SECURITY&descAlignY=58&descSize=14" width="100%" />
 
 <br/>
 
-<a href="https://linkedin.com/in/gupta-shweta5416">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/shweta77-byte">
-<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-A855F7?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:24bcscs048@student.rru.ac.in">
-<img src="https://img.shields.io/badge/EMAIL-Let's%20Connect-00F5D4?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Governance%2C+Risk+%26+Compliance;Information+Security+%7C+Security+Research;Turning+Ideas+Into+Impact" alt="Typing SVG" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=shweta77-byte&style=for-the-badge&color=A855F7&label=PROFILE+VIEWS"/>
+<a href="https://linkedin.com/in/gupta-shweta5416">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/shweta77-byte">
+<img src="https://img.shields.io/badge/GitHub-Follow-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:24bcscs048@student.rru.ac.in">
+<img src="https://img.shields.io/badge/Email-Contact-00BFA6?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -27,41 +25,25 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **Shweta Gupta** — a Computer Science and Engineering student specializing in Cybersecurity at **Rashtriya Raksha University, Gandhinagar**.
+Hi! I'm **Shweta Gupta**, a Computer Science and Engineering student specializing in Cybersecurity at **Rashtriya Raksha University, Gandhinagar**.
 
-I'm passionate about building secure digital environments and exploring how technology, intelligence, and security frameworks can work together.
+I'm passionate about cybersecurity, information security, and exploring technology-driven approaches to digital security.
 
-My interests lie at the intersection of:
+My interests lie at the intersection of **Cybersecurity and Governance, Risk & Compliance (GRC)**. I enjoy understanding how organizations protect their digital assets through security controls, risk management, compliance frameworks, and information security practices.
 
-- 🛡️ Cybersecurity & Information Security
-- 📋 Governance, Risk & Compliance (GRC)
-- 🔍 Security Operations & Threat Detection
-- ⚡ Security Automation & Innovation
+I believe in combining technical problem-solving with strategic security practices to contribute towards safer and more resilient digital environments.
 
-I enjoy transforming ideas into practical solutions while continuously exploring emerging technologies.
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=800&color=FF2E93&center=true&vCenter=true&width=700&lines=Curiosity+fuels+innovation.;Knowledge+builds+defense.;Innovation+creates+impact." alt="Animated mission statement"/>
-
-</div>
+**My Focus:** Cybersecurity | GRC | Information Security | Security Innovation
 
 ---
 
-## 🎯 My Core Domains
+## 🎯 Areas of Interest
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
-
-### 🛡️ CYBERSECURITY
-
-<img src="https://img.shields.io/badge/THREAT-Detection-FF2E93?style=flat-square"/>
-<img src="https://img.shields.io/badge/SECURITY-Operations-A855F7?style=flat-square"/>
-
-</div>
+### 🛡️ Cybersecurity
 
 - Threat Detection & Monitoring
 - Security Operations
@@ -74,8 +56,109 @@ I enjoy transforming ideas into practical solutions while continuously exploring
 </td>
 <td width="50%" valign="top">
 
+### 📋 Governance, Risk & Compliance
+
+- Governance, Risk & Compliance
+- Information Security Management Systems (ISMS)
+- ISO 27001
+- Security Risk Assessment
+- Security Policies & Controls
+- Compliance Management
+- DPDP Act & Data Protection
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚙️ Technical Skills & Technologies
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C-00BFA6?style=for-the-badge&logo=c&logoColor=white" />
+</p>
+
+### Development & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux" />
+</p>
+
+### Security & Automation
+
+<p>
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-FF2E93?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+### Development Frameworks & Libraries
+
+<p>
+<img src="https://img.shields.io/badge/Tkinter-Python_GUI-7C3AED?style=flat-square" />
+</p>
+
+### Security Frameworks & Concepts
+
+<p>
+<img src="https://img.shields.io/badge/ISO_27001-Information_Security-A855F7?style=flat-square" />
+<img src="https://img.shields.io/badge/ISMS-Security_Management-00BFA6?style=flat-square" />
+<img src="https://img.shields.io/badge/DPDP-Data_Protection-FF2E93?style=flat-square" />
+<img src="https://img.shields.io/badge/Risk_Assessment-GRC-7C3AED?style=flat-square" />
+</p>
+
+---
+
+## 🏆 Achievements & Recognition
+
+### 🥇 Maverick AI Effect Challenge
+**Top Ranker Award**
+
+Recognized with the Top Ranker Award in the Maverick AI Effect Challenge.
+
+### 🏅 Smart India Hackathon 2025
+**National Finalist**
+
+Achieved National Finalist recognition at Smart India Hackathon 2025.
+
+### 🥈 Smart India Hackathon 2026
+**Internal Round – 2nd Runner-Up**
+
+Secured 2nd Runner-Up position in the internal round of Smart India Hackathon 2026.
+
+**SIH Grand Finale Problem Statement:**
+
+*Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP*
+
+**Theme:** Blockchain & Cybersecurity
+
+Worked on a solution focused on conversational security investigation and automated threat reporting using Natural Language Processing.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with individuals, developers, and professionals passionate about cybersecurity, GRC, information security, and technology innovation.
+
+Whether it's exchanging ideas, discussing emerging technologies, or exploring collaboration opportunities, feel free to connect!
+
 <div align="center">
 
-### 📋 GOVERNANCE, RISK & COMPLIANCE
+<a href="https://linkedin.com/in/gupta-shweta5416">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-FF2E93?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<img src="https://img.shields.io/badge/GRC-Risk_Management-00F5D4?style=flat-square&logoColor
+<a href="mailto:24bcscs048@student.rru.ac.in">
+<img src="https://img.shields.io/badge/Email-Get_In_Touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### "Think Secure. Build Smart. Make an Impact."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFA6,50:7C3AED,100:FF2E93&height=110&section=footer" width="100%" />
+
+</div>
