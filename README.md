@@ -1,23 +1,20 @@
-```html
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F4D,50:1D4ED8,100:93C5FD&height=200&section=header&text=SHWETA%20GUPTA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CYBERSECURITY%20%7C%20GRC%20%7C%20INFORMATION%20SECURITY&descAlignY=58&descSize=14" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0F172A,70:075985,100:38BDF8&text=SHWETA%20GUPTA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CYBERSECURITY%20%7C%20GRC%20%7C%20INFORMATION%20SECURITY&descSize=15&descAlignY=58" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=Securing+the+Digital+World+%F0%9F%9B%A1%EF%B8%8F;Cybersecurity+%7C+Governance%2C+Risk+%26+Compliance;Exploring+Security+%7C+Building+Intelligent+Solutions;Think+Secure.+Build+Smart.+Innovate+Fearlessly." alt="Animated typing introduction"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Governance%2C+Risk+%26+Compliance;Information+Security+%7C+Security+Research;Turning+Ideas+Into+Impact" alt="Typing SVG" />
+<a href="https://linkedin.com/in/gupta-shweta5416"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/shweta77-byte"><img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:24bcscs048@student.rru.ac.in"><img src="https://img.shields.io/badge/EMAIL-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/gupta-shweta5416">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/shweta77-byte">
-<img src="https://img.shields.io/badge/GitHub-Follow-1E40AF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="mailto:24bcscs048@student.rru.ac.in">
-<img src="https://img.shields.io/badge/Email-Contact-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=shweta77-byte&style=flat-square&color=38BDF8&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -25,25 +22,39 @@
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Shweta Gupta**, a Computer Science and Engineering student specializing in Cybersecurity at **Rashtriya Raksha University, Gandhinagar**.
+<img align="right" width="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzV3Z2Z5Y3F2Z2Q4Z3B6Z2Z5Y3F2Z2Q4Z3B6Z2Z5Y3F2Z2Q4Z3B6/3o7qE1YN7aBOFPRw8E/giphy.gif"/>
 
-I'm passionate about cybersecurity, information security, and exploring technology-driven approaches to digital security.
+Hi, I'm **Shweta Gupta** — a Computer Science and Engineering student specializing in Cybersecurity at **Rashtriya Raksha University, Gandhinagar**.
 
-My interests lie at the intersection of **Cybersecurity and Governance, Risk & Compliance (GRC)**. I enjoy understanding how organizations protect their digital assets through security controls, risk management, compliance frameworks, and information security practices.
+I am passionate about building secure digital environments and exploring how technology, intelligence, and security frameworks can work together.
 
-I believe in combining technical problem-solving with strategic security practices to contribute towards safer and more resilient digital environments.
+My interests lie at the intersection of:
 
-**My Focus:** Cybersecurity | GRC | Information Security | Security Innovation
+- Cybersecurity & Information Security
+- Governance, Risk & Compliance (GRC)
+- Security Operations & Threat Detection
+- Security Automation & Innovation
+
+I enjoy transforming ideas into practical solutions while continuously exploring emerging technologies.
+
+<br clear="right"/>
 
 ---
 
-## 🎯 Areas of Interest
+## 🎯 My Core Domains
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Cybersecurity
+<div align="center">
+
+### 🛡️ CYBERSECURITY
+
+<img src="https://img.shields.io/badge/DEFENSE-Blue_Team-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/RESEARCH-Security-1D4ED8?style=flat-square"/>
+
+</div>
 
 - Threat Detection & Monitoring
 - Security Operations
@@ -56,10 +67,17 @@ I believe in combining technical problem-solving with strategic security practic
 </td>
 <td width="50%" valign="top">
 
-### 📋 Governance, Risk & Compliance
+<div align="center">
+
+### 📋 GOVERNANCE, RISK & COMPLIANCE
+
+<img src="https://img.shields.io/badge/GRC-Risk_Management-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/ISMS-ISO_27001-2563EB?style=flat-square"/>
+
+</div>
 
 - Governance, Risk & Compliance
-- Information Security Management Systems (ISMS)
+- Information Security Management Systems
 - ISO 27001
 - Security Risk Assessment
 - Security Policies & Controls
@@ -72,69 +90,63 @@ I believe in combining technical problem-solving with strategic security practic
 
 ---
 
-## ⚙️ Technical Skills & Technologies
+## ⚙️ Tech Stack & Tools
 
-### Programming Languages
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-60A5FA?style=for-the-badge&logo=c&logoColor=black" />
-</p>
+### 💻 Programming Languages
 
-### Development & Tools
+<img src="https://skillicons.dev/icons?i=python,c&theme=dark"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux" />
-</p>
+### 🧰 Development Environment
 
-### Security & Automation
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux&theme=dark"/>
 
-<p>
-<img src="https://img.shields.io/badge/Selenium-1D4ED8?style=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-1E40AF?style=for-the-badge&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-3B82F6?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
+### ⚡ Automation & Engineering
 
-### Development Frameworks & Libraries
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 
-<p>
-<img src="https://img.shields.io/badge/Tkinter-Python_GUI-2563EB?style=flat-square" />
-</p>
+### 🔐 Security Frameworks & Concepts
 
-### Security Frameworks & Concepts
+<img src="https://img.shields.io/badge/ISO_27001-Information_Security-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ISMS-Security_Management-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DPDP-Data_Protection-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Risk_Assessment-GRC-7C3AED?style=for-the-badge"/>
 
-<p>
-<img src="https://img.shields.io/badge/ISO_27001-Information_Security-1E40AF?style=flat-square" />
-<img src="https://img.shields.io/badge/ISMS-Security_Management-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/DPDP-Data_Protection-60A5FA?style=flat-square" />
-<img src="https://img.shields.io/badge/Risk_Assessment-GRC-3B82F6?style=flat-square" />
-</p>
+</div>
 
 ---
 
 ## 🏆 Achievements & Recognition
 
-### 🥇 Maverick AI Effect Challenge
+<div align="center">
 
+<img src="https://img.shields.io/badge/🏆_MAVERICK_AI_EFFECT_CHALLENGE-Top_Ranker-FFD700?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🚀_SMART_INDIA_HACKATHON_2025-National_Finalist-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🥈_SIH_2026-Internal_Round_2nd_Runner--Up-7C3AED?style=for-the-badge"/>
+
+</div>
+
+### 🥇 Maverick AI Effect Challenge
 **Top Ranker Award**
 
 Recognized with the Top Ranker Award in the Maverick AI Effect Challenge.
 
 ### 🏅 Smart India Hackathon 2025
-
 **National Finalist**
 
 Achieved National Finalist recognition at Smart India Hackathon 2025.
 
 ### 🥈 Smart India Hackathon 2026
-
 **Internal Round – 2nd Runner-Up**
 
 Secured 2nd Runner-Up position in the internal round of Smart India Hackathon 2026.
 
 **SIH Grand Finale Problem Statement:**
 
-*Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP*
+> Conversational SIEM Assistant for Investigation and Automated Threat Reporting using NLP
 
 **Theme:** Blockchain & Cybersecurity
 
@@ -142,27 +154,48 @@ Worked on a solution focused on conversational security investigation and automa
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with individuals, developers, and professionals passionate about cybersecurity, GRC, information security, and technology innovation.
-
-Whether it's exchanging ideas, discussing emerging technologies, or exploring collaboration opportunities, feel free to connect!
+## 📊 GitHub Activity
 
 <div align="center">
 
-<a href="https://linkedin.com/in/gupta-shweta5416">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shweta77-byte&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1"/>
 
-<a href="mailto:24bcscs048@student.rru.ac.in">
-<img src="https://img.shields.io/badge/Email-Get_In_Touch-1E40AF?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shweta77-byte&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shweta77-byte&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" width="70%"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shweta77-byte/shweta77-byte/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Always+Learning.+Always+Securing.;Open+to+Collaboration+%26+Innovation.;Let's+Build+Something+Meaningful." alt="Animated connection text"/>
 
 <br/><br/>
 
-### "Think Secure. Build Smart. Make an Impact."
+<a href="https://linkedin.com/in/gupta-shweta5416"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:24bcscs048@student.rru.ac.in"><img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,50:1D4ED8,100:0B1F4D&height=110&section=footer" width="100%" />
+<br/><br/>
+
+### ⚡ "Think Secure. Build Smart. Make an Impact."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:38BDF8,50:075985,100:020617" width="100%"/>
 
 </div>
-```
+
